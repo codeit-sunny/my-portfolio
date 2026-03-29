@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import Welcome from "./Welcome";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
-import About from "./components/about";
+import About from "./components/About";
 import Skills from "./components/Skills";
 import Projects from "./components/Project";
 import Testimonials from "./components/Testimonial";
